@@ -1,0 +1,9 @@
+# Merge these settings into the active Codex user config.
+# If [tui] already exists, add or update only its status_line_provider key.
+[tui]
+status_line_provider = { server = "ichikawa-statusline", tool = "statusline" }
+
+[mcp_servers.ichikawa-statusline]
+command = "powershell.exe"
+# Replace the last argument with the path printed by cygpath -am.
+args = ["-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-File", "C:/Users/YOUR_NAME/workspace/codex-three-line-statusline/codex-three-line-statusline.ps1"]
